@@ -1,0 +1,8 @@
+# 个人文件永不入库
+*.local.md
+private/
+.env
+*.key
+*.pem
+__pycache__/
+.DS_Store
