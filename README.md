@@ -11,13 +11,14 @@
 2. **简洁明了、易懂易读易识别**：状态条 + 四卡均衡、图表优先、口径统一、历史趋势、大白话；默认露关键信息，详情点开。
 3. **卡内能处理**：查看结果与处理入口固定在卡内；修复/清理/停止先展示说明建议，二次确认后执行。
 4. **分层压成本**：轻量层零 Token、常规层搭车每小时检测、深查层每日/手动；只有对话异常判断需要模型。
-5. **静默为默认**：黄灯不打扰，橙区/连续失败才提醒，同指纹去重；永不自动归档、停任务、删文件、改阈值。
+5. **档案与用量同页**：四卡下方真实存储卡 + 手动订阅用量卡 + 可搜索排序的交付文件清单（复制路径取原档）；分片上传暂存放大单文件上限，可选转入工作区指定文件夹。
+6. **静默为默认**：黄灯不打扰，橙区/连续失败才提醒，同指纹去重；永不自动归档、停任务、删文件、改阈值。
 
 ## 目录
 
 | 文件 | 内容 |
 |---|---|
-| [docs/status-detection-space.md](docs/status-detection-space.md) | 完整规格：四卡、评分、Token、卡内操作、三层节奏、验收 |
+| [docs/status-detection-space.md](docs/status-detection-space.md) | 完整规格：四卡、评分、Token、卡内操作、档案与用量、上传暂存、三层节奏、验收 |
 | [templates/status-space-build-prompt.md](templates/status-space-build-prompt.md) | 可复制给自己 Muse 的搭建指令 |
 | [scripts/host_metrics.py](scripts/host_metrics.py) | 运行主机指标采集（零模型、只读、单行 JSON） |
 | [scripts/privacy_scan.py](scripts/privacy_scan.py) | 分享配置前的隐私扫描（只读） |
